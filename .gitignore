@@ -1,0 +1,4 @@
+# Ignore keys
+*.pem
+# ignore packaged extension
+*.crx
