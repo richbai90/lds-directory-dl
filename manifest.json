@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Directory CSV Exporter",
+  "version": "1.0",
+  "description": "Fetches household directory data and exports it to CSV.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://directory.churchofjesuschrist.org/*"
+  ],
+  "action": {
+    "default_title": "Export Directory to CSV"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
